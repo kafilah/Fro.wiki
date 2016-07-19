@@ -75,7 +75,7 @@ _ Proto build 1_
 #### Week 2
 _Proto build 2_
 * [goals] I would like to implement the carousel function into the character page of the game. Add challenges.
-implement the first page (the play, settings, faq page into the game) 
+implement the first page (the play, settings, faq page into the game). Contact bloggers and send screenshots of prototype about adding them to my directory page!
 
 #### Week 3
 * Adding music. Implementing challenges. Implement social media sharing of the characters. (screenshot share). Make sure the effects work on the moving objects. Implement scrolling background. s
